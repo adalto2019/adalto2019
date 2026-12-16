@@ -1,8 +1,8 @@
 ### 👋 Olá tudo bem, meu nome é Adalto Junior, muito obrigado por visitar essa página.. 
 
 
-- ⚡ Atualmente trabalho como programador de sistemas de informação em um renomado instituto de gestão hospitalar.
-- 🔭 Sou formado em *Sistemas Para Internet* com pós-graduação em *Gestão Hospitalar*, e eterno estudante na busca de novas trilhas de aprendizado... 
+- 🎯 Atualmente trabalho como programador de sistemas de informação em um renomado instituto de gestão hospitalar.
+- 📚 Sou formado em *Sistemas Para Internet* com pós-graduação em *Gestão Hospitalar*, e eterno estudante na busca de novas trilhas de aprendizado... 
 
 <br/>
   <!--
@@ -12,21 +12,22 @@
   - Tema transparente:  Este tema é otimizado para ter uma boa aparência nos temas padrão claro e escuro do GitHub. Você pode ativar este tema usando o &theme=transparentparâmetro da seguinte forma:
   -->
 
+
 #### 📊 Estatísticas do GitHub
 
 <table>
   <tr>
     <td>
       <img
-        src="./profile/stats.svg"
+        src="https://github-readme-stats.vercel.app/api?username=adalto2019&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=transparent"
         alt="GitHub Stats"
         height="180"
       />
     </td>
     <td>
       <img
-        src="./profile/top-langs.svg"
-        alt="Top Languages"
+        src="https://github-readme-stats.vercel.app/api/top-langs/?username=adalto2019&layout=compact&langs_count=8&hide_border=true&theme=transparent"
+        alt="Tecnologias mais utilizadas"
         height="180"
       />
     </td>
